@@ -26,3 +26,5 @@ We are importing two important Playwright functions.
 <!-- test('Login Test', async ({ page }) => {
 
 }); --> creates a test
+
+using fixtures
