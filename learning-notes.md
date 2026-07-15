@@ -19,3 +19,10 @@ Also, never upload it to GitHub.
 tests
 
 Contains your automation scripts.
+
+const { test, expect } = require('@playwright/test');
+We are importing two important Playwright functions.
+
+<!-- test('Login Test', async ({ page }) => {
+
+}); --> creates a test
