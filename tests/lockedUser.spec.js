@@ -12,5 +12,5 @@ test("Locked User", async ({ page }) => {
     loginData.lockedUser.password,
   );
 
-  await expect(await login.getErrorMessage()).toContainText("locked out"); //asertion
+  await expect(page.locator('[data-test="error"]')).toContainText("locked out"); //asertion
 });
